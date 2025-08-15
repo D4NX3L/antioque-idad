@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Día de la Antioqueñidad en Guatapé - FIESTA DE LA ANTIOQUEÑIDAD INEM 2025</title>
+    <meta name="description" content="Descubre la celebración del Día de la Antioqueñidad en Guatapé, un pueblo lleno de color, tradición y cultura paisa.">
+    
+    <!-- Fuentes de Google -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome para iconos -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- CSS personalizado -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Chart.js para gráficos -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body class="font-montserrat">
+    <!-- Header con navegación -->
+    <header class="bg-gradient-to-r from-yellow-500 via-red-500 to-blue-600 text-white shadow-lg fixed w-full top-0 z-50">
+        <nav class="container mx-auto px-4 py-3">
+            <div class="flex justify-between items-center">
+                <div class="text-2xl font-dancing font-bold">
+                    <i class="fas fa-mountain text-yellow-300"></i>
+                    Guatapé Antioqueño
+                </div>
+                <div class="hidden md:flex space-x-6">
+                    <a href="#inicio" class="hover:text-yellow-300 transition-colors">Inicio</a>
+                    <a href="#cultura" class="hover:text-yellow-300 transition-colors">Cultura</a>
+                    <a href="#gastronomia" class="hover:text-yellow-300 transition-colors">Gastronomía</a>
+                    <a href="#turismo" class="hover:text-yellow-300 transition-colors">Turismo</a>
+                    <a href="#historia" class="hover:text-yellow-300 transition-colors">Historia</a>
+                    <a href="#datos" class="hover:text-yellow-300 transition-colors">Datos</a>
+                </div>
+                <button id="menu-toggle" class="md:hidden text-2xl">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+            <!-- Menú móvil -->
+            <div id="mobile-menu" class="hidden md:hidden mt-4 space-y-2">
+                <a href="#inicio" class="block hover:text-yellow-300 transition-colors py-2">Inicio</a>
+                <a href="#cultura" class="block hover:text-yellow-300 transition-colors py-2">Cultura</a>
+                <a href="#gastronomia" class="block hover:text-yellow-300 transition-colors py-2">Gastronomía</a>
+                <a href="#turismo" class="block hover:text-yellow-300 transition-colors py-2">Turismo</a>
+                <a href="#historia" class="block hover:text-yellow-300 transition-colors py-2">Historia</a>
+                <a href="#datos" class="block hover:text-yellow-300 transition-colors py-2">Datos</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Sección Hero -->
+    <section id="inicio" class="hero-section relative min-h-screen flex items-center justify-center text-center text-white mt-16">
+        <div class="absolute inset-0 bg-black bg-opacity-40"></div>
+        <div class="relative z-10 max-w-4xl mx-auto px-4">
+            <h1 class="text-5xl md:text-7xl font-dancing font-bold mb-6 animate-fade-in">
+                FIESTA DE LA ANTIOQUEÑIDAD
+                <span class="block text-yellow-400">INEM 2025</span>
+            </h1>
+            <h2 class="text-2xl md:text-3xl font-semibold mb-8">
+                Día de la Antioqueñidad en Guatapé
+            </h2>
+            <p class="text-xl md:text-2xl mb-8 leading-relaxed">
+                Celebramos el orgullo paisa en el pueblo más colorido de Colombia
+            </p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center">
+                <button onclick="scrollToSection('cultura')" class="bg-yellow-500 hover:bg-yellow-600 text-black font-bold py-3 px-8 rounded-full transition-all transform hover:scale-105">
+                    <i class="fas fa-music mr-2"></i>
+                    Descubre la Cultura
+                </button>
+                <button onclick="scrollToSection('gastronomia')" class="bg-red-500 hover:bg-red-600 text-white font-bold py-3 px-8 rounded-full transition-all transform hover:scale-105">
+                    <i class="fas fa-utensils mr-2"></i>
+                    Sabores Paisas
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Cultura y Tradiciones -->
+    <section id="cultura" class="py-16 bg-gradient-to-b from-white to-yellow-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl md:text-5xl font-dancing font-bold text-blue-800 mb-4">
+                    <i class="fas fa-palette text-yellow-500"></i>
+                    Cultura y Tradiciones
+                </h2>
+                <p class="text-xl text-gray-700 max-w-3xl mx-auto">
+                    El Día de la Antioqueñidad en Guatapé es una celebración vibrante de nuestra identidad paisa
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12 items-center mb-16">
+                <div class="order-2 md:order-1">
+                    <h3 class="text-3xl font-bold text-blue-800 mb-6">
+                        <i class="fas fa-flag text-yellow-500 mr-3"></i>
+                        Desfile Cívico-Estudiantil
+                    </h3>
+                    <div class="space-y-4 text-lg text-gray-700">
+                        <p>
+                            <i class="fas fa-users text-blue-600 mr-2"></i>
+                            Los niños y jóvenes de la I.E. Nuestra Señora del Pilar marchan con orgullo por las calles principales
+                        </p>
+                        <p>
+                            <i class="fas fa-map-marker-alt text-red-500 mr-2"></i>
+                            Un recorrido que abraza todo el municipio con banderas y pancartas
+                        </p>
+                        <p>
+                            <i class="fas fa-tshirt text-yellow-600 mr-2"></i>
+                            Vestimenta tradicional que refleja nuestra herencia cultural
+                        </p>
+                    </div>
+                </div>
+                <div class="order-1 md:order-2">
+                    <img src="https://chivasrumba.com.co/wp-content/uploads/2022/10/Calle-aribba-comercio-Guatape-1.jpeg" 
+                         alt="Calles coloridas de Guatapé durante las festividades" 
+                         class="rounded-lg shadow-xl w-full h-80 object-cover transform hover:scale-105 transition-transform">
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12 items-center mb-16">
+                <div>
+                    <img src="https://turismoantioquia.travel/wp-content/uploads/2023/04/Guatape-2.jpg" 
+                         alt="Pueblo colorido de Guatapé" 
+                         class="rounded-lg shadow-xl w-full h-80 object-cover transform hover:scale-105 transition-transform">
+                </div>
+                <div>
+                    <h3 class="text-3xl font-bold text-blue-800 mb-6">
+                        <i class="fas fa-theater-masks text-red-500 mr-3"></i>
+                        Presentaciones Artísticas
+                    </h3>
+                    <div class="space-y-4 text-lg text-gray-700">
+                        <p>
+                            <i class="fas fa-music text-green-600 mr-2"></i>
+                            Danzas folclóricas en el parque principal
+                        </p>
+                        <p>
+                            <i class="fas fa-guitar text-yellow-600 mr-2"></i>
+                            Muestras musicales con cantos tradicionales
+                        </p>
+                        <p>
+                            <i class="fas fa-drama-masks text-purple-600 mr-2"></i>
+                            Obras teatrales alusivas a la identidad paisa
+                        </p>
+                        <p>
+                            <i class="fas fa-heart text-red-500 mr-2"></i>
+                            Bailes con trajes típicos antioqueños
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Galería de imágenes culturales -->
+            <div class="mb-12">
+                <h3 class="text-3xl font-bold text-center text-blue-800 mb-8">
+                    <i class="fas fa-images text-yellow-500 mr-3"></i>
+                    Galería Cultural
+                </h3>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="relative overflow-hidden rounded-lg shadow-lg group">
+                        <img src="https://media.traveler.es/photos/6137776bb57001fc862c8f2b/1:1/w_639,h_639,c_limit/106157.jpg" 
+                             alt="Colores de Guatapé" 
+                             class="w-full h-64 object-cover transform group-hover:scale-110 transition-transform">
+                        <div class="absolute inset-0 bg-black bg-opacity-40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <p class="text-white text-center font-semibold">Los Zócalos Coloridos</p>
+                        </div>
+                    </div>
+                    <div class="relative overflow-hidden rounded-lg shadow-lg group">
+                        <img src="https://elturismoencolombia.com/wp-content/uploads/2023/01/the-streets-of-guatape.jpg" 
+                             alt="Calles de Guatapé" 
+                             class="w-full h-64 object-cover transform group-hover:scale-110 transition-transform">
+                        <div class="absolute inset-0 bg-black bg-opacity-40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <p class="text-white text-center font-semibold">Arquitectura Colonial</p>
+                        </div>
+                    </div>
+                    <div class="relative overflow-hidden rounded-lg shadow-lg group">
+                        <img src="https://thumbs.dreamstime.com/b/guatape-antioquia-colombia-de-febrero-es-uno-los-pueblos-m%C3%A1s-coloridos-lo-refleja-en-la-forma-municipalidad-tur%C3%ADstica-andes-al-171359480.jpg" 
+                             alt="Plaza principal de Guatapé" 
+                             class="w-full h-64 object-cover transform group-hover:scale-110 transition-transform">
+                        <div class="absolute inset-0 bg-black bg-opacity-40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <p class="text-white text-center font-semibold">Plaza Central</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Gastronomía -->
+    <section id="gastronomia" class="py-16 bg-gradient-to-b from-red-50 to-yellow-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl md:text-5xl font-dancing font-bold text-red-700 mb-4">
+                    <i class="fas fa-utensils text-yellow-500"></i>
+                    Gastronomía Paisa
+                </h2>
+                <p class="text-xl text-gray-700 max-w-3xl mx-auto">
+                    Durante la celebración se instalan fondas y ferias populares con la mejor comida típica antioqueña
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12 items-center mb-16">
+                <div>
+                    <h3 class="text-3xl font-bold text-red-700 mb-6">
+                        <i class="fas fa-store text-green-500 mr-3"></i>
+                        Fondas Estudiantiles
+                    </h3>
+                    <div class="space-y-4 text-lg text-gray-700">
+                        <p>
+                            <i class="fas fa-graduation-cap text-blue-600 mr-2"></i>
+                            Los estudiantes organizan puestos de venta tradicionales
+                        </p>
+                        <p>
+                            <i class="fas fa-map text-yellow-600 mr-2"></i>
+                            Productos representativos de cada provincia de Antioquia
+                        </p>
+                        <p>
+                            <i class="fas fa-heart text-red-500 mr-2"></i>
+                            Recetas familiares transmitidas de generación en generación
+                        </p>
+                    </div>
+                </div>
+                <div>
+                    <img src="https://www.mycolombianrecipes.com/wp-content/uploads/2009/08/Recetas-Colombianas-Bandeja-Paisa.jpg" 
+                         alt="Bandeja Paisa tradicional" 
+                         class="rounded-lg shadow-xl w-full h-80 object-cover transform hover:scale-105 transition-transform">
+                </div>
+            </div>
+
+            <!-- Platos típicos -->
+            <div class="mb-12">
+                <h3 class="text-3xl font-bold text-center text-red-700 mb-8">
+                    <i class="fas fa-star text-yellow-500 mr-3"></i>
+                    Platos Tradicionales
+                </h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:scale-105 transition-transform">
+                        <img src="https://www.mycolombianrecipes.com/wp-content/uploads/2009/08/Receta-de-Bandeja-Paisa.jpg" 
+                             alt="Bandeja Paisa" 
+                             class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h4 class="text-xl font-bold text-red-700 mb-2">Bandeja Paisa</h4>
+                            <p class="text-gray-600">El plato más representativo de Antioquia con frijoles, arroz, carne, chicharrón y más.</p>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:scale-105 transition-transform">
+                        <img src="https://www.orgullosamenteantioqueno.com/wp-content/uploads/2023/03/Descubre-la-deliciosa-gastronomia-de-Medellin.jpg.webp" 
+                             alt="Arepa Paisa" 
+                             class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h4 class="text-xl font-bold text-red-700 mb-2">Arepa Paisa</h4>
+                            <p class="text-gray-600">Deliciosa arepa blanca que acompaña todas las comidas antioqueñas.</p>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:scale-105 transition-transform">
+                        <img src="https://www.mycolombianrecipes.com/wp-content/uploads/2014/11/Sancocho-Antioqueno-o-Paisa-Paisa-Region-Soup.jpg" 
+                             alt="Sancocho Antioqueño" 
+                             class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h4 class="text-xl font-bold text-red-700 mb-2">Sancocho</h4>
+                            <p class="text-gray-600">Sopa tradicional con carnes, verduras y plátano, perfecta para compartir.</p>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:scale-105 transition-transform">
+                        <img src="https://getvico.com/blog/wp-content/uploads/2023/06/Bandeja-Paisa.jpg" 
+                             alt="Buñuelos y dulces" 
+                             class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h4 class="text-xl font-bold text-red-700 mb-2">Buñuelos</h4>
+                            <p class="text-gray-600">Dulces típicos fritos que endulzan cualquier celebración paisa.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Turismo -->
+    <section id="turismo" class="py-16 bg-gradient-to-b from-blue-50 to-green-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl md:text-5xl font-dancing font-bold text-blue-800 mb-4">
+                    <i class="fas fa-mountain text-green-500"></i>
+                    Turismo en Guatapé
+                </h2>
+                <p class="text-xl text-gray-700 max-w-3xl mx-auto">
+                    Descubre los atractivos turísticos que hacen de Guatapé un destino único en Colombia
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12 items-center mb-16">
+                <div>
+                    <img src="https://www.guatapecolombia.net/wp-content/uploads/2019/01/fixedw_large_4x.jpg" 
+                         alt="Peñón de Guatapé" 
+                         class="rounded-lg shadow-xl w-full h-80 object-cover transform hover:scale-105 transition-transform">
+                </div>
+                <div>
+                    <h3 class="text-3xl font-bold text-blue-800 mb-6">
+                        <i class="fas fa-mountain text-green-500 mr-3"></i>
+                        El Peñón de Guatapé
+                    </h3>
+                    <div class="space-y-4 text-lg text-gray-700">
+                        <p>
+                            <i class="fas fa-stairs text-blue-600 mr-2"></i>
+                            740 escalones hasta la cima para una vista espectacular
+                        </p>
+                        <p>
+                            <i class="fas fa-eye text-green-600 mr-2"></i>
+                            Vista panorámica de la represa y los paisajes antioqueños
+                        </p>
+                        <p>
+                            <i class="fas fa-history text-yellow-600 mr-2"></i>
+                            Una formación rocosa de más de 65 millones de años
+                        </p>
+                        <p>
+                            <i class="fas fa-camera text-red-500 mr-2"></i>
+                            El mirador más fotografiado de Colombia
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12 items-center mb-16">
+                <div class="order-2 md:order-1">
+                    <h3 class="text-3xl font-bold text-blue-800 mb-6">
+                        <i class="fas fa-palette text-yellow-500 mr-3"></i>
+                        Los Zócalos Coloridos
+                    </h3>
+                    <div class="space-y-4 text-lg text-gray-700">
+                        <p>
+                            <i class="fas fa-paint-brush text-red-600 mr-2"></i>
+                            Casas decoradas con motivos tradicionales paisas
+                        </p>
+                        <p>
+                            <i class="fas fa-home text-blue-600 mr-2"></i>
+                            Arquitectura colonial preservada con colores vibrantes
+                        </p>
+                        <p>
+                            <i class="fas fa-art text-green-600 mr-2"></i>
+                            Cada zócalo cuenta una historia única del pueblo
+                        </p>
+                        <p>
+                            <i class="fas fa-walking text-purple-600 mr-2"></i>
+                            Perfecto para caminar y descubrir cada detalle
+                        </p>
+                    </div>
+                </div>
+                <div class="order-1 md:order-2">
+                    <img src="https://previews.123rf.com/images/quasarphoto/quasarphoto1702/quasarphoto170200462/71666684-colourful-house-exterior-in-guatape-colombia.jpg" 
+                         alt="Zócalos coloridos de Guatapé" 
+                         class="rounded-lg shadow-xl w-full h-80 object-cover transform hover:scale-105 transition-transform">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Historia -->
+    <section id="historia" class="py-16 bg-gradient-to-b from-yellow-50 to-orange-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl md:text-5xl font-dancing font-bold text-orange-700 mb-4">
+                    <i class="fas fa-book text-blue-500"></i>
+                    Historia y Personajes
+                </h2>
+                <p class="text-xl text-gray-700 max-w-3xl mx-auto">
+                    Conoce la rica historia de Guatapé y los personajes que forjaron nuestra identidad
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 mb-16">
+                <div class="bg-white rounded-lg shadow-lg p-8 transform hover:scale-105 transition-transform">
+                    <div class="text-center mb-6">
+                        <i class="fas fa-calendar-alt text-4xl text-orange-600 mb-4"></i>
+                        <h3 class="text-2xl font-bold text-orange-700">Fundación</h3>
+                    </div>
+                    <p class="text-gray-700 text-center">
+                        Guatapé fue fundado en 1811, convirtiéndose en un importante centro de la región antioqueña.
+                    </p>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow-lg p-8 transform hover:scale-105 transition-transform">
+                    <div class="text-center mb-6">
+                        <i class="fas fa-water text-4xl text-blue-600 mb-4"></i>
+                        <h3 class="text-2xl font-bold text-orange-700">La Represa</h3>
+                    </div>
+                    <p class="text-gray-700 text-center">
+                        La construcción de la represa en los años 70 transformó el paisaje y la economía local.
+                    </p>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow-lg p-8 transform hover:scale-105 transition-transform">
+                    <div class="text-center mb-6">
+                        <i class="fas fa-palette text-4xl text-red-600 mb-4"></i>
+                        <h3 class="text-2xl font-bold text-orange-700">Los Zócalos</h3>
+                    </div>
+                    <p class="text-gray-700 text-center">
+                        La tradición de decorar zócalos comenzó como una forma de identificar las casas y negocios.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Personajes Históricos -->
+            <div class="mb-12">
+                <h3 class="text-3xl font-bold text-center text-orange-700 mb-8">
+                    <i class="fas fa-users text-blue-500 mr-3"></i>
+                    Personajes Destacados
+                </h3>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="bg-white rounded-lg shadow-lg p-8">
+                        <h4 class="text-2xl font-bold text-orange-700 mb-4">
+                            <i class="fas fa-user-tie text-blue-600 mr-3"></i>
+                            Líderes Fundadores
+                        </h4>
+                        <p class="text-gray-700 mb-4">
+                            Los colonizadores antioqueños que establecieron Guatapé trajeron consigo la cultura paisa 
+                            que caracteriza al municipio hasta hoy.
+                        </p>
+                        <ul class="text-gray-600 space-y-2">
+                            <li><i class="fas fa-star text-yellow-500 mr-2"></i>Tradición familiar y trabajo comunitario</li>
+                            <li><i class="fas fa-star text-yellow-500 mr-2"></i>Valores de hospitalidad y emprendimiento</li>
+                            <li><i class="fas fa-star text-yellow-500 mr-2"></i>Preservación de costumbres ancestrales</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="bg-white rounded-lg shadow-lg p-8">
+                        <h4 class="text-2xl font-bold text-orange-700 mb-4">
+                            <i class="fas fa-paint-brush text-red-600 mr-3"></i>
+                            Artistas Locales
+                        </h4>
+                        <p class="text-gray-700 mb-4">
+                            Los artesanos y pintores locales han mantenido viva la tradición de los zócalos coloridos, 
+                            convirtiendo cada casa en una obra de arte.
+                        </p>
+                        <ul class="text-gray-600 space-y-2">
+                            <li><i class="fas fa-star text-yellow-500 mr-2"></i>Técnicas tradicionales de pintura</li>
+                            <li><i class="fas fa-star text-yellow-500 mr-2"></i>Motivos inspirados en la naturaleza</li>
+                            <li><i class="fas fa-star text-yellow-500 mr-2"></i>Transmisión de conocimientos generacionales</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Datos y Demografía -->
+    <section id="datos" class="py-16 bg-gradient-to-b from-green-50 to-blue-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl md:text-5xl font-dancing font-bold text-green-700 mb-4">
+                    <i class="fas fa-chart-bar text-blue-500"></i>
+                    Datos Interesantes
+                </h2>
+                <p class="text-xl text-gray-700 max-w-3xl mx-auto">
+                    Conoce las cifras y datos curiosos que hacen único a Guatapé
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-16">
+                <div class="bg-white rounded-lg shadow-lg p-8 text-center transform hover:scale-105 transition-transform">
+                    <i class="fas fa-users text-4xl text-green-600 mb-4"></i>
+                    <h3 class="text-3xl font-bold text-green-700 mb-2">5,500</h3>
+                    <p class="text-gray-600">Habitantes aproximados</p>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow-lg p-8 text-center transform hover:scale-105 transition-transform">
+                    <i class="fas fa-map-marker-alt text-4xl text-blue-600 mb-4"></i>
+                    <h3 class="text-3xl font-bold text-green-700 mb-2">2,000m</h3>
+                    <p class="text-gray-600">Altura sobre el nivel del mar</p>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow-lg p-8 text-center transform hover:scale-105 transition-transform">
+                    <i class="fas fa-thermometer-half text-4xl text-red-600 mb-4"></i>
+                    <h3 class="text-3xl font-bold text-green-700 mb-2">18°C</h3>
+                    <p class="text-gray-600">Temperatura promedio</p>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow-lg p-8 text-center transform hover:scale-105 transition-transform">
+                    <i class="fas fa-mountain text-4xl text-yellow-600 mb-4"></i>
+                    <h3 class="text-3xl font-bold text-green-700 mb-2">740</h3>
+                    <p class="text-gray-600">Escalones del Peñón</p>
+                </div>
+            </div>
+
+            <!-- Gráfico demográfico -->
+            <div class="bg-white rounded-lg shadow-lg p-8 mb-12">
+                <h3 class="text-2xl font-bold text-center text-green-700 mb-8">
+                    <i class="fas fa-chart-pie text-blue-500 mr-3"></i>
+                    Distribución Económica
+                </h3>
+                <div class="max-w-2xl mx-auto">
+                    <canvas id="economyChart" style="height: 400px;"></canvas>
+                </div>
+            </div>
+
+            <!-- Ubicación -->
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h3 class="text-3xl font-bold text-green-700 mb-6">
+                        <i class="fas fa-map text-blue-500 mr-3"></i>
+                        Ubicación Estratégica
+                    </h3>
+                    <div class="space-y-4 text-lg text-gray-700">
+                        <p>
+                            <i class="fas fa-road text-blue-600 mr-2"></i>
+                            A 79 km de Medellín por carretera pavimentada
+                        </p>
+                        <p>
+                            <i class="fas fa-clock text-green-600 mr-2"></i>
+                            2 horas de viaje desde la capital antioqueña
+                        </p>
+                        <p>
+                            <i class="fas fa-compass text-yellow-600 mr-2"></i>
+                            Oriente antioqueño, región de gran belleza natural
+                        </p>
+                        <p>
+                            <i class="fas fa-water text-blue-500 mr-2"></i>
+                            Junto a la represa más importante de Colombia
+                        </p>
+                    </div>
+                </div>
+                <div>
+                    <img src="https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2024/07/24/istock-1417655910.jpeg" 
+                         alt="Vista panorámica de Guatapé" 
+                         class="rounded-lg shadow-xl w-full h-80 object-cover transform hover:scale-105 transition-transform">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gradient-to-r from-blue-800 via-red-700 to-yellow-600 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <h3 class="text-2xl font-dancing font-bold mb-4">
+                        <i class="fas fa-mountain text-yellow-300"></i>
+                        Guatapé Antioqueño
+                    </h3>
+                    <p class="text-gray-200 mb-4">
+                        Celebrando el orgullo paisa en el pueblo más colorido de Colombia.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-2xl hover:text-yellow-300 transition-colors">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="#" class="text-2xl hover:text-yellow-300 transition-colors">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="text-2xl hover:text-yellow-300 transition-colors">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-xl font-semibold mb-4">Enlaces Útiles</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#cultura" class="hover:text-yellow-300 transition-colors">Cultura</a></li>
+                        <li><a href="#gastronomia" class="hover:text-yellow-300 transition-colors">Gastronomía</a></li>
+                        <li><a href="#turismo" class="hover:text-yellow-300 transition-colors">Turismo</a></li>
+                        <li><a href="#historia" class="hover:text-yellow-300 transition-colors">Historia</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-xl font-semibold mb-4">Contacto</h4>
+                    <div class="space-y-2">
+                        <p><i class="fas fa-map-marker-alt mr-2"></i>Guatapé, Antioquia, Colombia</p>
+                        <p><i class="fas fa-phone mr-2"></i>+57 (4) 861-1063</p>
+                        <p><i class="fas fa-envelope mr-2"></i>info@guatape.gov.co</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-400 pt-8 text-center">
+                <p class="text-2xl font-dancing font-bold text-yellow-300 mb-2">
+                    FIESTA DE LA ANTIOQUEÑIDAD INEM 2025
+                </p>
+                <p class="text-gray-200">
+                    © 2025 Micrositio Día de la Antioqueñidad. Orgullosamente paisa. 
+                    Hecho con <i class="fas fa-heart text-red-400"></i> para celebrar nuestra cultura.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
